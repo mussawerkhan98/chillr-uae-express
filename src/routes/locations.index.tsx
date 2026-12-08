@@ -93,6 +93,85 @@ function LocationsPage() {
         </div>
       </section>
 
+      <section className="container-page pb-16">
+        <div className="max-w-3xl text-muted-foreground leading-relaxed">
+          <h2 className="font-display text-3xl font-bold text-navy tracking-tight">
+            Chiller van rental across the UAE
+          </h2>
+          <p className="mt-4">
+            IQRAR runs chiller vans and freezer trucks in all seven emirates, 24 hours a day. Whether
+            you're moving fresh produce from Deira, seafood from Fujairah Port or medicines to a
+            clinic in Abu Dhabi, we plan each trip around the temperature your cargo needs. Chiller
+            vans hold 0°C to +10°C, and freezer trucks handle frozen goods.
+          </p>
+
+          <h3 className="mt-8 font-display text-xl font-semibold text-navy">
+            Response times by emirate
+          </h3>
+          <ul className="mt-3 list-disc pl-5 space-y-1">
+            <li>
+              <Link to="/locations/$city" params={{ city: "dubai" }} className="text-primary underline">Dubai</Link>{" "}
+              and{" "}
+              <Link to="/locations/$city" params={{ city: "sharjah" }} className="text-primary underline">Sharjah</Link>
+              : 30–60 minutes
+            </li>
+            <li>
+              <Link to="/locations/$city" params={{ city: "ajman" }} className="text-primary underline">Ajman</Link>
+              : 45–75 minutes
+            </li>
+            <li>
+              <Link to="/locations/$city" params={{ city: "abu-dhabi" }} className="text-primary underline">Abu Dhabi</Link>
+              : 45–90 minutes
+            </li>
+            <li>
+              <Link to="/locations/$city" params={{ city: "umm-al-quwain" }} className="text-primary underline">Umm Al Quwain</Link>
+              : 60–90 minutes
+            </li>
+            <li>
+              <Link to="/locations/$city" params={{ city: "ras-al-khaimah" }} className="text-primary underline">Ras Al Khaimah</Link>
+              : 60–120 minutes
+            </li>
+            <li>
+              <Link to="/locations/$city" params={{ city: "fujairah" }} className="text-primary underline">Fujairah</Link>
+              : 90–150 minutes
+            </li>
+          </ul>
+
+          <h3 className="mt-8 font-display text-xl font-semibold text-navy">
+            Inter-emirate cold transport
+          </h3>
+          <p className="mt-3">
+            Many of our runs cross emirate borders: Jebel Ali to Abu Dhabi, Sharjah's Industrial Area
+            to Dubai hotels, Fujairah Port to Dubai and Sharjah, and UAQ to Ajman and Ras Al Khaimah.
+            One booking covers the whole trip, with the same van and the same temperature from pickup
+            to delivery.
+          </p>
+
+          <h3 className="mt-8 font-display text-xl font-semibold text-navy">Rental options</h3>
+          <p className="mt-3">
+            Choose daily, weekly or monthly rental, with a driver or self-drive (subject to rental
+            terms). Businesses with regular routes, such as supermarkets, caterers and pharma
+            distributors, usually choose monthly contracts. Short-term rental suits events, seasonal
+            peaks and one-off deliveries.
+          </p>
+
+          <h3 className="mt-8 font-display text-xl font-semibold text-navy">What we carry</h3>
+          <p className="mt-3">
+            Fruit and vegetables, dairy, meat and poultry, seafood, frozen food, chocolate and
+            confectionery, flowers and plants, and pharmaceutical and medical supplies. See{" "}
+            <Link to="/services" className="text-primary underline">all services</Link>.
+          </p>
+
+          <p className="mt-8">
+            Not sure which emirate covers your route? Call or WhatsApp{" "}
+            <a href="tel:+971505986571" className="text-primary font-semibold underline">
+              +971 50 598 6571
+            </a>{" "}
+            with your pickup and drop-off points and we'll confirm availability and price.
+          </p>
+        </div>
+      </section>
+
       <FaqSection faqs={faqs} eyebrow="FAQ" title="Coverage questions, answered." />
     </>
   );
